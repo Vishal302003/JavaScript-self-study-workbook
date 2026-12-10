@@ -1,0 +1,12 @@
+.list1 {
+    text-decoration: line-through;
+    color: gray;
+}
+
+li {
+    margin: 10px;
+}
+
+li button {
+    margin-left: 15px;
+}
